@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="E-Commerce Automation Regression Suite" verbose="1">
+    
+    <listeners>
+        <listener class-name="listeners.TestListener" />
+    </listeners>
+
+    <test name="E-Commerce Core Scenarios">
+        <classes>
+            <class name="tests.LoginTest" />
+            <class name="tests.ProductCatalogTest" />
+            <class name="tests.CartTest" />
+            <class name="tests.EndToEndOrderTest" />
+            <class name="tests.ApiTest" />
+        </classes>
+    </test>
+</suite>
